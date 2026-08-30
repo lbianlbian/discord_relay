@@ -20,4 +20,6 @@ def request_router():
         requests.post(DISCORD_URL, json=request.get_json(), headers=DISCORD_HEADERS)
         return "request done"
     else:
+        dummy_msg = {"content": "asdfasdfasd"}
+        requests.post(DISCORD_URL, json=dummy_msg, headers=DISCORD_HEADERS)
         return "whatever"
